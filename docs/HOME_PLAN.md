@@ -19,3 +19,4 @@ packing lists. The Personal Core does not keep packing lists of its own; it link
 ## Tasks
 
 Filed as GitHub issues on 2026-11-29 (#9 to #11): [open issues](https://github.com/shawn-learn/pack-pal/issues). Issues labelled `needs-shawn` are waiting on Shawn. Moving this repo's other TODO lists into issues is #8.
+Filed as GitHub issues on 2026-11-29 (#9 to #11): [open issues](https://github.com/shawn-learn/pack-pal/issues). Issues labelled `needs-shawn` are waiting on Shawn.
